@@ -65,47 +65,47 @@ that behave the same on day 1000 as they do on day 1.
 
 <p align="center">
   <a href="https://github.com/saibontha18-hub/linux-char-driver">
-    <img src="https://opengraph.githubassets.com/1/saibontha18-hub/linux-char-driver" width="400" alt="linux-char-driver" />
+    <img src="./cards/linux-char-driver.svg" width="400" alt="linux-char-driver" />
   </a>
   <a href="https://github.com/saibontha18-hub/uart-data-logger">
-    <img src="https://opengraph.githubassets.com/1/saibontha18-hub/uart-data-logger" width="400" alt="uart-data-logger" />
+    <img src="./cards/uart-data-logger.svg" width="400" alt="uart-data-logger" />
   </a>
 </p>
 <p align="center">
   <a href="https://github.com/saibontha18-hub/freertos-skeleton">
-    <img src="https://opengraph.githubassets.com/1/saibontha18-hub/freertos-skeleton" width="400" alt="freertos-skeleton" />
+    <img src="./cards/freertos-skeleton.svg" width="400" alt="freertos-skeleton" />
   </a>
   <a href="https://github.com/saibontha18-hub/cmocka-unit-tests">
-    <img src="https://opengraph.githubassets.com/1/saibontha18-hub/cmocka-unit-tests" width="400" alt="cmocka-unit-tests" />
+    <img src="./cards/cmocka-unit-tests.svg" width="400" alt="cmocka-unit-tests" />
   </a>
 </p>
 <p align="center">
   <a href="https://github.com/saibontha18-hub/modbus-rtu-slave">
-    <img src="https://opengraph.githubassets.com/1/saibontha18-hub/modbus-rtu-slave" width="400" alt="modbus-rtu-slave" />
+    <img src="./cards/modbus-rtu-slave.svg" width="400" alt="modbus-rtu-slave" />
   </a>
   <a href="https://github.com/saibontha18-hub/json-stream">
-    <img src="https://opengraph.githubassets.com/1/saibontha18-hub/json-stream" width="400" alt="json-stream" />
+    <img src="./cards/json-stream.svg" width="400" alt="json-stream" />
   </a>
 </p>
 <p align="center">
   <a href="https://github.com/saibontha18-hub/can-frame-codec">
-    <img src="https://opengraph.githubassets.com/1/saibontha18-hub/can-frame-codec" width="400" alt="can-frame-codec" />
+    <img src="./cards/can-frame-codec.svg" width="400" alt="can-frame-codec" />
   </a>
   <a href="https://github.com/saibontha18-hub/dbc-decode">
-    <img src="https://opengraph.githubassets.com/1/saibontha18-hub/dbc-decode" width="400" alt="dbc-decode" />
+    <img src="./cards/dbc-decode.svg" width="400" alt="dbc-decode" />
   </a>
 </p>
 <p align="center">
   <a href="https://github.com/saibontha18-hub/j1939-codec">
-    <img src="https://opengraph.githubassets.com/1/saibontha18-hub/j1939-codec" width="400" alt="j1939-codec" />
+    <img src="./cards/j1939-codec.svg" width="400" alt="j1939-codec" />
   </a>
   <a href="https://github.com/saibontha18-hub/fault-inject">
-    <img src="https://opengraph.githubassets.com/1/saibontha18-hub/fault-inject" width="400" alt="fault-inject" />
+    <img src="./cards/fault-inject.svg" width="400" alt="fault-inject" />
   </a>
 </p>
 <p align="center">
   <a href="https://github.com/saibontha18-hub/lockfree-ring">
-    <img src="https://opengraph.githubassets.com/1/saibontha18-hub/lockfree-ring" width="400" alt="lockfree-ring" />
+    <img src="./cards/lockfree-ring.svg" width="400" alt="lockfree-ring" />
   </a>
 </p>
 

@@ -65,47 +65,47 @@ that behave the same on day 1000 as they do on day 1.
 
 <p align="center">
   <a href="https://github.com/saibontha18-hub/linux-char-driver">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=saibontha18-hub&repo=linux-char-driver&theme=dark&title_color=58A6FF&bg_color=0D1117" alt="linux-char-driver" />
+    <img src="https://opengraph.githubassets.com/1/saibontha18-hub/linux-char-driver" alt="linux-char-driver" />
   </a>
   <a href="https://github.com/saibontha18-hub/uart-data-logger">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=saibontha18-hub&repo=uart-data-logger&theme=dark&title_color=58A6FF&bg_color=0D1117" alt="uart-data-logger" />
+    <img src="https://opengraph.githubassets.com/1/saibontha18-hub/uart-data-logger" alt="uart-data-logger" />
   </a>
 </p>
 <p align="center">
   <a href="https://github.com/saibontha18-hub/freertos-skeleton">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=saibontha18-hub&repo=freertos-skeleton&theme=dark&title_color=58A6FF&bg_color=0D1117" alt="freertos-skeleton" />
+    <img src="https://opengraph.githubassets.com/1/saibontha18-hub/freertos-skeleton" alt="freertos-skeleton" />
   </a>
   <a href="https://github.com/saibontha18-hub/cmocka-unit-tests">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=saibontha18-hub&repo=cmocka-unit-tests&theme=dark&title_color=58A6FF&bg_color=0D1117" alt="cmocka-unit-tests" />
+    <img src="https://opengraph.githubassets.com/1/saibontha18-hub/cmocka-unit-tests" alt="cmocka-unit-tests" />
   </a>
 </p>
 <p align="center">
   <a href="https://github.com/saibontha18-hub/modbus-rtu-slave">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=saibontha18-hub&repo=modbus-rtu-slave&theme=dark&title_color=58A6FF&bg_color=0D1117" alt="modbus-rtu-slave" />
+    <img src="https://opengraph.githubassets.com/1/saibontha18-hub/modbus-rtu-slave" alt="modbus-rtu-slave" />
   </a>
   <a href="https://github.com/saibontha18-hub/json-stream">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=saibontha18-hub&repo=json-stream&theme=dark&title_color=58A6FF&bg_color=0D1117" alt="json-stream" />
+    <img src="https://opengraph.githubassets.com/1/saibontha18-hub/json-stream" alt="json-stream" />
   </a>
 </p>
 <p align="center">
   <a href="https://github.com/saibontha18-hub/can-frame-codec">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=saibontha18-hub&repo=can-frame-codec&theme=dark&title_color=58A6FF&bg_color=0D1117" alt="can-frame-codec" />
+    <img src="https://opengraph.githubassets.com/1/saibontha18-hub/can-frame-codec" alt="can-frame-codec" />
   </a>
   <a href="https://github.com/saibontha18-hub/dbc-decode">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=saibontha18-hub&repo=dbc-decode&theme=dark&title_color=58A6FF&bg_color=0D1117" alt="dbc-decode" />
+    <img src="https://opengraph.githubassets.com/1/saibontha18-hub/dbc-decode" alt="dbc-decode" />
   </a>
 </p>
 <p align="center">
   <a href="https://github.com/saibontha18-hub/j1939-codec">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=saibontha18-hub&repo=j1939-codec&theme=dark&title_color=58A6FF&bg_color=0D1117" alt="j1939-codec" />
+    <img src="https://opengraph.githubassets.com/1/saibontha18-hub/j1939-codec" alt="j1939-codec" />
   </a>
   <a href="https://github.com/saibontha18-hub/fault-inject">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=saibontha18-hub&repo=fault-inject&theme=dark&title_color=58A6FF&bg_color=0D1117" alt="fault-inject" />
+    <img src="https://opengraph.githubassets.com/1/saibontha18-hub/fault-inject" alt="fault-inject" />
   </a>
 </p>
 <p align="center">
   <a href="https://github.com/saibontha18-hub/lockfree-ring">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=saibontha18-hub&repo=lockfree-ring&theme=dark&title_color=58A6FF&bg_color=0D1117" alt="lockfree-ring" />
+    <img src="https://opengraph.githubassets.com/1/saibontha18-hub/lockfree-ring" alt="lockfree-ring" />
   </a>
 </p>
 
@@ -115,8 +115,8 @@ that behave the same on day 1000 as they do on day 1.
 ### GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=saibontha18-hub&show_icons=true&theme=dark&title_color=58A6FF&bg_color=0D1117" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saibontha18-hub&layout=compact&theme=dark&title_color=58A6FF&bg_color=0D1117" alt="Most used languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=saibontha18-hub&theme=github_dark" alt="GitHub statistics" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=saibontha18-hub&theme=github_dark" alt="Most used languages" />
 </p>
 
 <br>

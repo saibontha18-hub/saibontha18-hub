@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="120" viewBox="0 0 400 120">
+  <rect x="0.5" y="0.5" width="399" height="119" rx="4.5" fill="#0d1117" stroke="#30363d"/>
+  <g transform="translate(16, 13)" fill="#58a6ff"><path d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.5 2.5 0 0 1 4.5 9h8Z"/></g>
+  <text x="38" y="27" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="16" font-weight="600" fill="#58a6ff">linux-char-driver</text>
+  <text x="16" y="53" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13" fill="#c9d1d9">Linux character device driver with ioctl interface,</text>
+  <text x="16" y="71" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="13" fill="#c9d1d9">multiple minors, and a user-space test suite</text>
+  <circle cx="22" cy="96" r="6" fill="#555555"/>
+  <text x="32" y="100" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" fill="#8b949e">C</text>
+  <g transform="translate(65, 88)" fill="#8b949e"><polygon points="8,1.5 10,6 15,6.4 11.2,9.9 12.3,15 8,12.3 3.7,15 4.8,9.9 1,6.4 6,6"/></g>
+  <text x="83" y="100" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" fill="#8b949e">0</text>
+  <g transform="translate(99, 88)" fill="none" stroke="#8b949e" stroke-width="1.4"><circle cx="4" cy="3" r="2.2" fill="#8b949e" stroke="none"/><circle cx="4" cy="13" r="2.2" fill="#8b949e" stroke="none"/><circle cx="12" cy="3" r="2.2" fill="#8b949e" stroke="none"/><path d="M4 5.5v5M4 8.5c0 2 3 1 6.5-3"/></g>
+  <text x="117" y="100" font-family="Segoe UI, Ubuntu, Sans-Serif" font-size="12" fill="#8b949e">0</text>
+</svg>

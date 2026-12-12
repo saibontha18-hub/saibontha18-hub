@@ -6,7 +6,7 @@
 </defs>
 <rect x="-80" y="-103" width="574" height="445" rx="14" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
 <ellipse cx="207.0" cy="302.0" rx="261.0" ry="15" fill="#000000" opacity="0.45" filter="url(#soft)"/>
-<text x="-54" y="-61" font-size="12" fill="#8B949E" font-family="Ubuntu,Helvetica,Arial,sans-serif">209 contributions in the last year</text>
+<text x="-54" y="-61" font-size="12" fill="#8B949E" font-family="Ubuntu,Helvetica,Arial,sans-serif">224 contributions in the last year</text>
 <text x="0" y="-50" font-size="10" fill="#8B949E" text-anchor="middle" font-family="Ubuntu,Helvetica,Arial,sans-serif">Dec</text>
 <text x="36" y="-30" font-size="10" fill="#8B949E" text-anchor="middle" font-family="Ubuntu,Helvetica,Arial,sans-serif">Jan</text>
 <text x="72" y="-10" font-size="10" fill="#8B949E" text-anchor="middle" font-family="Ubuntu,Helvetica,Arial,sans-serif">Feb</text>
@@ -1774,9 +1774,9 @@
 </g>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -7; 0 0" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1" dur="3.6s" begin="13.59s" repeatCount="indefinite"/>
-<polygon points="369,191 378,196 378,225 369,220" fill="#1f57a7"/>
-<polygon points="387,191 378,196 378,225 387,220" fill="#184380"/>
-<polygon points="378,186 387,191 378,196 369,191" fill="#2F81F7"/>
+<polygon points="369,200 378,205 378,225 369,220" fill="#003e85"/>
+<polygon points="387,200 378,205 378,225 387,220" fill="#002f66"/>
+<polygon points="378,195 387,200 378,205 369,200" fill="#005CC5"/>
 </g>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -7; 0 0" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1" dur="3.6s" begin="13.86s" repeatCount="indefinite"/>
@@ -1810,15 +1810,15 @@
 </g>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -7; 0 0" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1" dur="3.6s" begin="13.63s" repeatCount="indefinite"/>
-<polygon points="360,196 369,201 369,230 360,225" fill="#1f57a7"/>
-<polygon points="378,196 369,201 369,230 378,225" fill="#184380"/>
-<polygon points="369,191 378,196 369,201 360,196" fill="#2F81F7"/>
+<polygon points="360,205 369,210 369,230 360,225" fill="#003e85"/>
+<polygon points="378,205 369,210 369,230 378,225" fill="#002f66"/>
+<polygon points="369,200 378,205 369,210 360,205" fill="#005CC5"/>
 </g>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -7; 0 0" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1" dur="3.6s" begin="13.90s" repeatCount="indefinite"/>
-<polygon points="378,187 387,192 387,230 378,225" fill="#3b70ad"/>
-<polygon points="396,187 387,192 387,230 396,225" fill="#2d5684"/>
-<polygon points="387,182 396,187 387,192 378,187" fill="#58A6FF"/>
+<polygon points="378,196 387,201 387,230 378,225" fill="#1f57a7"/>
+<polygon points="396,196 387,201 387,230 396,225" fill="#184380"/>
+<polygon points="387,191 396,196 387,201 378,196" fill="#2F81F7"/>
 </g>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -7; 0 0" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1" dur="3.6s" begin="14.17s" repeatCount="indefinite"/>
@@ -1900,9 +1900,9 @@
 </g>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -7; 0 0" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1" dur="3.6s" begin="14.54s" repeatCount="indefinite"/>
-<polygon points="396,215 405,220 405,240 396,235" fill="#003e85"/>
-<polygon points="414,215 405,220 405,240 414,235" fill="#002f66"/>
-<polygon points="405,210 414,215 405,220 396,215" fill="#005CC5"/>
+<polygon points="396,224 405,229 405,240 396,235" fill="#092039"/>
+<polygon points="414,224 405,229 405,240 414,235" fill="#07182c"/>
+<polygon points="405,219 414,224 405,229 396,224" fill="#0E3055"/>
 </g>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -7; 0 0" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1" dur="3.6s" begin="14.80s" repeatCount="indefinite"/>
@@ -1912,15 +1912,15 @@
 </g>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -7; 0 0" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1" dur="3.6s" begin="13.50s" repeatCount="indefinite"/>
-<polygon points="315,211 324,216 324,245 315,240" fill="#1f57a7"/>
-<polygon points="333,211 324,216 324,245 333,240" fill="#184380"/>
-<polygon points="324,206 333,211 324,216 315,211" fill="#2F81F7"/>
+<polygon points="315,220 324,225 324,245 315,240" fill="#003e85"/>
+<polygon points="333,220 324,225 324,245 333,240" fill="#002f66"/>
+<polygon points="324,215 333,220 324,225 315,220" fill="#005CC5"/>
 </g>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -7; 0 0" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1" dur="3.6s" begin="13.77s" repeatCount="indefinite"/>
-<polygon points="333,202 342,207 342,245 333,240" fill="#3b70ad"/>
-<polygon points="351,202 342,207 342,245 351,240" fill="#2d5684"/>
-<polygon points="342,197 351,202 342,207 333,202" fill="#58A6FF"/>
+<polygon points="333,211 342,216 342,245 333,240" fill="#1f57a7"/>
+<polygon points="351,211 342,216 342,245 351,240" fill="#184380"/>
+<polygon points="342,206 351,211 342,216 333,211" fill="#2F81F7"/>
 </g>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -7; 0 0" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1" dur="3.6s" begin="14.04s" repeatCount="indefinite"/>
@@ -1954,9 +1954,9 @@
 </g>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -7; 0 0" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1" dur="3.6s" begin="13.81s" repeatCount="indefinite"/>
-<polygon points="324,216 333,221 333,250 324,245" fill="#1f57a7"/>
-<polygon points="342,216 333,221 333,250 342,245" fill="#184380"/>
-<polygon points="333,211 342,216 333,221 324,216" fill="#2F81F7"/>
+<polygon points="324,225 333,230 333,250 324,245" fill="#003e85"/>
+<polygon points="342,225 333,230 333,250 342,245" fill="#002f66"/>
+<polygon points="333,220 342,225 333,230 324,225" fill="#005CC5"/>
 </g>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -7; 0 0" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1" dur="3.6s" begin="14.08s" repeatCount="indefinite"/>
@@ -2224,9 +2224,9 @@
 </g>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -7; 0 0" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1" dur="3.6s" begin="16.56s" repeatCount="indefinite"/>
-<polygon points="423,278 432,283 432,285 423,280" fill="#0e1217"/>
-<polygon points="441,278 432,283 432,285 441,280" fill="#0b0e11"/>
-<polygon points="432,273 441,278 432,283 423,278" fill="#161B22"/>
+<polygon points="423,242 432,247 432,285 423,280" fill="#3b70ad"/>
+<polygon points="441,242 432,247 432,285 441,280" fill="#2d5684"/>
+<polygon points="432,237 441,242 432,247 423,242" fill="#58A6FF"/>
 </g>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -7; 0 0" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1" dur="3.6s" begin="16.34s" repeatCount="indefinite"/>
@@ -2239,5 +2239,11 @@
 <polygon points="414,283 423,288 423,290 414,285" fill="#0e1217"/>
 <polygon points="432,283 423,288 423,290 432,285" fill="#0b0e11"/>
 <polygon points="423,278 432,283 423,288 414,283" fill="#161B22"/>
+</g>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0; 0 -7; 0 0" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1" dur="3.6s" begin="16.65s" repeatCount="indefinite"/>
+<polygon points="405,288 414,293 414,295 405,290" fill="#0e1217"/>
+<polygon points="423,288 414,293 414,295 423,290" fill="#0b0e11"/>
+<polygon points="414,283 423,288 414,293 405,288" fill="#161B22"/>
 </g>
 </svg>

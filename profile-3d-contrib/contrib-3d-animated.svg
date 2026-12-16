@@ -6,7 +6,7 @@
 </defs>
 <rect x="-80" y="-103" width="574" height="445" rx="14" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
 <ellipse cx="207.0" cy="302.0" rx="261.0" ry="15" fill="#000000" opacity="0.45" filter="url(#soft)"/>
-<text x="-54" y="-61" font-size="12" fill="#8B949E" font-family="Ubuntu,Helvetica,Arial,sans-serif">228 contributions in the last year</text>
+<text x="-54" y="-61" font-size="12" fill="#8B949E" font-family="Ubuntu,Helvetica,Arial,sans-serif">229 contributions in the last year</text>
 <text x="0" y="-50" font-size="10" fill="#8B949E" text-anchor="middle" font-family="Ubuntu,Helvetica,Arial,sans-serif">Dec</text>
 <text x="27" y="-35" font-size="10" fill="#8B949E" text-anchor="middle" font-family="Ubuntu,Helvetica,Arial,sans-serif">Jan</text>
 <text x="63" y="-15" font-size="10" fill="#8B949E" text-anchor="middle" font-family="Ubuntu,Helvetica,Arial,sans-serif">Feb</text>
@@ -2182,9 +2182,9 @@
 </g>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -7; 0 0" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1" dur="3.6s" begin="16.47s" repeatCount="indefinite"/>
-<polygon points="441,268 450,273 450,275 441,270" fill="#0e1217"/>
-<polygon points="459,268 450,273 450,275 459,270" fill="#0b0e11"/>
-<polygon points="450,263 459,268 450,273 441,268" fill="#161B22"/>
+<polygon points="441,259 450,264 450,275 441,270" fill="#092039"/>
+<polygon points="459,259 450,264 450,275 459,270" fill="#07182c"/>
+<polygon points="450,254 459,259 450,264 441,259" fill="#0E3055"/>
 </g>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -7; 0 0" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1" dur="3.6s" begin="15.71s" repeatCount="indefinite"/>
@@ -2203,6 +2203,12 @@
 <polygon points="414,237 423,242 423,280 414,275" fill="#3b70ad"/>
 <polygon points="432,237 423,242 423,280 432,275" fill="#2d5684"/>
 <polygon points="423,232 432,237 423,242 414,237" fill="#58A6FF"/>
+</g>
+<g>
+<animateTransform attributeName="transform" type="translate" values="0 0; 0 -7; 0 0" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1" dur="3.6s" begin="16.52s" repeatCount="indefinite"/>
+<polygon points="432,273 441,278 441,280 432,275" fill="#0e1217"/>
+<polygon points="450,273 441,278 441,280 450,275" fill="#0b0e11"/>
+<polygon points="441,268 450,273 441,278 432,273" fill="#161B22"/>
 </g>
 <g>
 <animateTransform attributeName="transform" type="translate" values="0 0; 0 -7; 0 0" keyTimes="0; 0.5; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1" dur="3.6s" begin="16.02s" repeatCount="indefinite"/>
